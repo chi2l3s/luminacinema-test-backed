@@ -1,0 +1,2 @@
+CREATE DATABASE lumina_cinema_auth;
+CREATE DATABASE lumina_cinema_users;

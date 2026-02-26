@@ -1,0 +1,16 @@
+services:
+  users-service:
+    container_name: users-service
+    image: lumina-cinema/users-service:dev
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: always
+    env_file:
+      - .env.production.local
+    networks:
+      - lumina-cinema
+
+networks:
+  lumina-cinema:
+    external: true

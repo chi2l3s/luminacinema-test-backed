@@ -1,0 +1,18 @@
+services:
+  notification-service:
+    container_name: notification-service
+    image: lumina-cinema/notification-service:dev
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: always
+    env_file:
+      - .env.production.local
+    expose:
+      - "9102"
+    networks:
+      - lumina-cinema
+
+networks:
+  lumina-cinema:
+    external: true
